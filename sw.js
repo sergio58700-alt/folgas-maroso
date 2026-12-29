@@ -1,5 +1,5 @@
-// Folgas Maroso v2026.12.29-sem-previsto
-const CACHE = "folgas-maroso-v2026.12.29-sem-previsto";
+// Folgas Maroso v2026.12.29-kanban29b
+const CACHE = "folgas-maroso-v2026.12.29-kanban29bb";
 const ARQUIVOS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()));
